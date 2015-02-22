@@ -1,1 +1,1 @@
-A Full Featured Video Editor
+A Full Featured Video Editor, eventually
